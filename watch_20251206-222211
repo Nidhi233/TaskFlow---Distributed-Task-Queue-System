@@ -1,0 +1,13 @@
+Every 2.0s: curl -s http://localhost:8080/api/metrics | jq                                                                             Nidhis-MBP-2.lan: 22:22:10
+                                                                                                                                                    in 0.016s (0)
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
+                                                                                                                                                                 
